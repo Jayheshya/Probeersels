@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schaakspel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Schaakspel</h1>
+        <div class="game-info">
+            <div class="turn-indicator">Beurt: Wit</div>
+            <div class="status">Status: Spel bezig</div>
+        </div>
+        <div id="chess-board" class="chess-board"></div>
+        <div class="controls">
+            <button id="reset-btn">Nieuw Spel</button>
+            <button id="undo-btn">Ongedaan Maken</button>
+        </div>
+    </div>
+    <div id="promotion-modal" class="modal">
+        <div class="modal-content">
+            <h2>Kies promotie stuk</h2>
+            <div class="promotion-options">
+                <button class="promotion-btn" data-piece="queen">♕ Dame</button>
+                <button class="promotion-btn" data-piece="rook">♖ Toren</button>
+                <button class="promotion-btn" data-piece="bishop">♗ Loper</button>
+                <button class="promotion-btn" data-piece="knight">♘ Paard</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
